@@ -26,6 +26,8 @@ A curated list of AI-powered coding tools: editors, agents, code completion, rev
 - [Documentation](#documentation)
 - [Code Models](#code-models)
 - [Developer Productivity Tools](#developer-productivity-tools)
+- [AI Frameworks and SDKs](#ai-frameworks-and-sdks)
+- [Local LLM Tools](#local-llm-tools)
 - [DevOps and Infrastructure](#devops-and-infrastructure)
 - [Security](#security)
 - [Database and API Tools](#database-and-api-tools)
